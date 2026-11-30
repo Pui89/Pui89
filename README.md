@@ -137,3 +137,8 @@ PUI89's active portfolio contains six products. Shared AI Core is shared enginee
 Maturity describes documented development state, not commercial readiness. No physical prototype, integrated hardware, field validation, certification or production capability is implied. Concept art, simulation and passing software tests are not physical-performance evidence. Do not publish readiness percentages without a current, traceable evidence register.
 
 **Latest dated evidence note:** Coconut Harvest AI's 24 November repository update records dataset split-isolation checks, public image-source research and a blank field-discovery register. It does not establish an approved training dataset, completed human annotation, a trained/evaluated PUI89 model, accuracy metrics or a working harvesting robot.
+
+
+## Agent Skills, Agents, MCP & Plugins governance
+
+Before creating new AI-agent capabilities, PUI89 searches and verifies existing reusable work in nine designated upstream repositories. The [PUI89 Agent Skills, Agents, MCP & Plugins Reuse Policy v1.0](docs/PUI89_AGENT_SKILLS_REUSE_POLICY_V1.0.md) defines the source register, licence/provenance/security/cost checks, reuse decisions, approval boundaries and branch/PR workflow. New development is allowed only for a documented capability gap. This policy applies across all six active products, Shared AI Core, research, website and engineering operations.
