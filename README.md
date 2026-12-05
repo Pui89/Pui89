@@ -50,3 +50,17 @@ PUI89 is independently developed. No partnership, sponsorship, equipment availab
 ---
 
 <sub>Thailand · Independent · Evidence-led · Safety-conscious · Open-source-first</sub>
+
+## 2027–2028 Strategic Direction
+
+**Build the Core. Prove the Products. Scale Globally.** PUI89's active portfolio is exactly six product programmes, supported by the Shared AI Core (common infrastructure, not a seventh product): Coconut Harvest AI; Sentinel; AI HOME; AI NOMAD; AI Global SUV; and AI Step-Through Scooter.
+
+The programme prioritises reusable engineering, measurable product requirements, rights-cleared real-world data, simulation, reproducible software tests, physical validation when hardware exists, serviceability and customer evidence. The two research candidates per product are maintained in [PUI89-Research](https://github.com/Pui89/PUI89-Research).
+
+**Development status:** PUI89 is an independent, founder-led initiative—not a registered manufacturer or a claim of completed products, deployed systems, funding, customer validation or production capability. Use **Proposed / Specified / Implemented / Tested / Validated** precisely. Simulation is not physical validation; passing software tests does not establish product safety or field performance.
+
+**Resource and adoption gates:** free-to-use resources only unless separately approved; verify commercial-use rights and source provenance before adoption; exclude China-origin or China-controlled models, tools, datasets, infrastructure, hardware and suppliers; no paid API, subscription, cloud GPU, purchase or deployment without explicit approval. Unknown rights or origin means HOLD, not approval.
+
+## Official links
+- [PUI89 website](https://pui89.github.io/) · [Thai website](https://pui89.github.io/th.html)
+- [Shared AI Core](https://github.com/Pui89/PUI89-Shared-AI-Core) · [MOS](https://github.com/Pui89/PUI89-MOS) · [Research](https://github.com/Pui89/PUI89-Research)
