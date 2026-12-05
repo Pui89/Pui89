@@ -64,3 +64,11 @@ PUI89 เป็นโครงการอิสระ จะไม่ถือ�
 ## ลิงก์หลัก
 - [เว็บไซต์ PUI89](https://pui89.github.io/) · [เว็บไซต์ภาษาไทย](https://pui89.github.io/th.html)
 - [Shared AI Core](https://github.com/Pui89/PUI89-Shared-AI-Core) · [MOS](https://github.com/Pui89/PUI89-MOS) · [Research](https://github.com/Pui89/PUI89-Research)
+
+## โครงการยกระดับวิศวกรรมแบบบูรณาการ 2027–2028
+
+PUI89 จะยกระดับผลิตภัณฑ์ active ทั้ง 6 รายการด้วยระบบวิศวกรรมร่วม 12 ระบบ ได้แก่ การรับรู้หลายรูปแบบ; World Model ที่อ้างอิงหลักฐาน; ปัญญาประเมินความไม่แน่นอน; ปัญญาเชิงคาดการณ์; การวางแผนแบบปรับตัว; ความปลอดภัยและการตรวจสอบ; การตรวจจับและฟื้นตัวจากความผิดปกติ; การจัดการพลังงาน; ปฏิสัมพันธ์ระหว่างมนุษย์กับเครื่องจักร; ความมั่นคงปลอดภัยไซเบอร์และความเป็นส่วนตัว; การวินิจฉัยและบำรุงรักษา; และการตรวจสอบด้วยหลักฐาน
+
+ผลิตภัณฑ์ทั้ง 6 ยังคงมีหัวข้องานวิจัยที่เสนอ 2 หัวข้อต่อรายการ รวม 12 หัวข้อ รายละเอียดสถาปัตยกรรมฉบับสองภาษา ลำดับความสำคัญรายผลิตภัณฑ์ การเชื่อมโยงหัวข้องานวิจัย เกณฑ์ประเมิน และข้อกำกับ อยู่ใน [แผนแม่บท PUI89 Research](https://github.com/Pui89/PUI89-Research/blob/main/docs/PUI89_SIX_PRODUCT_TWELVE_TOPIC_SYSTEM_UPGRADE_MASTER_PLAN_2027_2028.th.md) และ [ฉบับภาษาอังกฤษ](https://github.com/Pui89/PUI89-Research/blob/main/docs/PUI89_SIX_PRODUCT_TWELVE_TOPIC_SYSTEM_UPGRADE_MASTER_PLAN_2027_2028.md) การส่งมอบประสานผ่าน [แผน MOS](https://github.com/Pui89/PUI89-MOS/blob/main/docs/PUI89_SIX_PRODUCT_SYSTEM_UPGRADE_DELIVERY_PLAN_2027_2028.th.md)
+
+การเพิ่มเติมทั้งหมดเป็นระดับ Proposed/Specified จนกว่าจะมีหลักฐานการ Implement และการทดสอบ ไม่ได้สร้างผลิตภัณฑ์เพิ่ม และ Shared AI Core ยังคงเป็นโครงสร้างพื้นฐานร่วม ไม่ใช่ผลิตภัณฑ์ลำดับที่ 7
