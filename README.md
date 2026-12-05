@@ -64,3 +64,11 @@ The programme prioritises reusable engineering, measurable product requirements,
 ## Official links
 - [PUI89 website](https://pui89.github.io/) · [Thai website](https://pui89.github.io/th.html)
 - [Shared AI Core](https://github.com/Pui89/PUI89-Shared-AI-Core) · [MOS](https://github.com/Pui89/PUI89-MOS) · [Research](https://github.com/Pui89/PUI89-Research)
+
+## Unified Engineering Upgrade Programme (2027–2028)
+
+PUI89 will strengthen its six active products through 12 reusable engineering systems: multimodal perception; evidence-grounded world modelling; uncertainty intelligence; predictive intelligence; adaptive planning; safety and verification; fault detection and recovery; energy intelligence; human–machine interaction; cybersecurity and privacy; diagnostics and maintainability; and evidence-led validation.
+
+The six products retain two candidate research topics each (12 total). The authoritative bilingual architecture, product-specific priorities, research-topic mapping, evaluation gates and governance requirements are maintained in the [PUI89 Research Master Plan](https://github.com/Pui89/PUI89-Research/blob/main/docs/PUI89_SIX_PRODUCT_TWELVE_TOPIC_SYSTEM_UPGRADE_MASTER_PLAN_2027_2028.md) and [Thai edition](https://github.com/Pui89/PUI89-Research/blob/main/docs/PUI89_SIX_PRODUCT_TWELVE_TOPIC_SYSTEM_UPGRADE_MASTER_PLAN_2027_2028.th.md). Delivery is coordinated through the [PUI89 MOS plan](https://github.com/Pui89/PUI89-MOS/blob/main/docs/PUI89_SIX_PRODUCT_SYSTEM_UPGRADE_DELIVERY_PLAN_2027_2028.md).
+
+All additions remain proposed/specification-level until supported by implementation and test evidence. No additional product is created; Shared AI Core remains common infrastructure, not product seven.
