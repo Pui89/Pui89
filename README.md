@@ -10,6 +10,12 @@ PUI89 is an independent, Thailand-based initiative developing software-first Ind
 
 We are building the foundations and evaluating ideas step by step. Product concepts are not claims of finished products, physical prototypes or validated performance.
 
+## 3D Product Visuals
+
+The six active PUI89 product repositories should each carry a product-specific 3D concept render, and the portfolio overview should show all six together. The Shared AI Core is common infrastructure and should use an architecture diagram, not a seventh product image.
+
+**Status:** 3D render assets are **PENDING** until the actual files are committed and reviewed. Do not use broken image links or substitute unrelated stock images. All concept renders must be labelled *Concept / Proposed Design* and must not imply a built or validated product. See the [main portfolio visualisation standard](https://github.com/Pui89/Pui89.github.io).
+
 ## What we are building
 
 | Project | Focus |
