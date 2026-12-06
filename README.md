@@ -6,61 +6,52 @@
 
 **From AI Projects to AI Products. Build. Prove. Deliver.**
 
-PUI89 is an independent, Thailand-based initiative developing software-first Industrial AI and robotics concepts. Our work connects practical AI, perception, robotics and intelligent mobility.
+PUI89 is an independent, Thailand-based, founder-led initiative developing software-first Industrial AI and robotics concepts. Our work connects practical AI, perception, robotics and intelligent mobility.
 
-We are building the foundations and evaluating ideas step by step. Product concepts are not claims of finished products, physical prototypes or validated performance.
+PUI89 is an initiative—not a registered manufacturer. Product concepts are not claims of finished products, physical prototypes, deployed systems, funding, customer validation or production capability.
 
-## What we are building
+## Product portfolio
 
-| Project | Focus |
+| Product programme | Focus |
 |---|---|
 | [Coconut Harvest AI](https://github.com/Pui89/Coconut-Harvest-AI) | Coconut maturity perception and harvesting-system research |
 | [Sentinel](https://github.com/Pui89/PUI89-All-Terrain-Inspection-Robot) | Four-legged, all-terrain inspection robotics |
 | [AI HOME](https://github.com/Pui89/AI-Home-Safety-Robot) | Indoor awareness and home assistance |
 | [AI NOMAD](https://github.com/Pui89/AI-Mobile-Assistant-Robot) | Four-wheel mobile assistant |
-| [AI Global SUV](https://github.com/Pui89/PUI89-AI-Global-SUV) | Intelligent mobility and driver advisory systems |
+| [AI Global SUV](https://github.com/Pui89/PUI89-AI-Global-SUV) | Intelligent mobility and driver-advisory systems |
 | [AI Step-Through Scooter](https://github.com/Pui89/AI-Step-Through-Scooter) | Rider-focused intelligence and road awareness |
 
 ## Shared engineering foundation
 
-The **PUI89 Shared AI Core** is common infrastructure—not a seventh product. It is designed to support reusable perception, multimodal reasoning, uncertainty handling, safety checks and evidence traceability across projects.
+**PUI89 Shared AI Core** is common infrastructure, not a seventh product. It is intended to support reusable perception, multimodal reasoning, uncertainty handling, safety checks and evidence traceability across the portfolio.
 
-## How we work
+## Strategy and engineering principles
 
-- **Evidence first:** distinguish proposed, implemented, tested, simulated and physically validated work.
-- **Safety by design:** uncertainty, safe fallback and human oversight matter.
-- **Responsible technology:** review data provenance, commercial-use rights, security and resource requirements before adoption.
-- **Practical engineering:** prioritise reproducible tests and real-world constraints.
+**Build the Core. Prove the Products. Scale Globally.**
 
-Current implementation and test results are documented in each project repository. Simulation is not physical validation; software tests do not prove hardware performance or product readiness.
+- **Evidence first:** distinguish Proposed, Specified, Implemented, Tested and Validated work. Use each status only when supported by evidence.
+- **Safety by design:** account for uncertainty, safe fallback and human oversight.
+- **Responsible adoption:** verify data provenance, commercial-use rights, security and resource requirements before use.
+- **Practical engineering:** prioritise measurable requirements, reproducible tests, serviceability and real-world constraints.
+
+Simulation is not physical validation. Software tests do not establish hardware performance, product safety or field readiness. Current implementation and test evidence belongs in the relevant project repository.
+
+**Resource and adoption gates:** use free resources unless separately approved; verify commercial-use rights and source provenance before adoption. Exclude China-origin or China-controlled models, tools, datasets, infrastructure, hardware and suppliers. No paid APIs, subscriptions, cloud GPUs, purchases or deployment without explicit approval. Unknown rights or origin means **HOLD**, not approval.
 
 ## Collaboration
 
-We welcome relevant collaboration with technology companies, hardware providers, researchers and experienced developers. Areas include AI software, robotics, sensors, computing hardware, materials, testing and technical expertise.
+We welcome relevant collaboration with technology companies, hardware providers, researchers and experienced developers in AI software, robotics, sensors, computing hardware, materials, testing and technical expertise.
 
 PUI89 is independently developed. No partnership, sponsorship, equipment availability or deployment is implied unless explicitly confirmed.
 
 **Contact:** [puinuanmanee@gmail.com](mailto:puinuanmanee@gmail.com?subject=PUI89%20Collaboration)
 
-- [Official website](https://pui89.github.io/)
-- [Thai website](https://pui89.github.io/th.html)
-- [Engineering Atlas](https://pui89.github.io/engineering-atlas.html)
-- [Shared AI Core](https://pui89.github.io/ai-core.html)
+## Official links
+
+- [PUI89 website](https://pui89.github.io/) · [Thai website](https://pui89.github.io/th.html)
+- [Engineering Atlas](https://pui89.github.io/engineering-atlas.html) · [Shared AI Core](https://pui89.github.io/ai-core.html)
+- [Shared AI Core repository](https://github.com/Pui89/PUI89-Shared-AI-Core) · [MOS](https://github.com/Pui89/PUI89-MOS) · [Research](https://github.com/Pui89/PUI89-Research)
 
 ---
 
 <sub>Thailand · Independent · Evidence-led · Safety-conscious · Open-source-first</sub>
-
-## 2027–2028 Strategic Direction
-
-**Build the Core. Prove the Products. Scale Globally.** PUI89's active portfolio is exactly six product programmes, supported by the Shared AI Core (common infrastructure, not a seventh product): Coconut Harvest AI; Sentinel; AI HOME; AI NOMAD; AI Global SUV; and AI Step-Through Scooter.
-
-The programme prioritises reusable engineering, measurable product requirements, rights-cleared real-world data, simulation, reproducible software tests, physical validation when hardware exists, serviceability and customer evidence. The two research candidates per product are maintained in [PUI89-Research](https://github.com/Pui89/PUI89-Research).
-
-**Development status:** PUI89 is an independent, founder-led initiative—not a registered manufacturer or a claim of completed products, deployed systems, funding, customer validation or production capability. Use **Proposed / Specified / Implemented / Tested / Validated** precisely. Simulation is not physical validation; passing software tests does not establish product safety or field performance.
-
-**Resource and adoption gates:** free-to-use resources only unless separately approved; verify commercial-use rights and source provenance before adoption; exclude China-origin or China-controlled models, tools, datasets, infrastructure, hardware and suppliers; no paid API, subscription, cloud GPU, purchase or deployment without explicit approval. Unknown rights or origin means HOLD, not approval.
-
-## Official links
-- [PUI89 website](https://pui89.github.io/) · [Thai website](https://pui89.github.io/th.html)
-- [Shared AI Core](https://github.com/Pui89/PUI89-Shared-AI-Core) · [MOS](https://github.com/Pui89/PUI89-MOS) · [Research](https://github.com/Pui89/PUI89-Research)
