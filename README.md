@@ -55,3 +55,32 @@ PUI89 is independently developed. No partnership, sponsorship, equipment availab
 ---
 
 <sub>Thailand · Independent · Evidence-led · Safety-conscious · Open-source-first</sub>
+
+
+## What PUI89 should improve next
+
+PUI89 should move from broad concept descriptions to a small, repeatable evidence pipeline. For each of the six product programmes, maintain one current product brief, one measurable next milestone, one evidence register and one explicit list of unresolved risks. Prioritise completing a narrow, reproducible software evaluation before expanding features or claiming physical capability.
+
+### Portfolio-wide release gates
+
+1. **Requirements:** define the intended user, one initial use case, operating environment, non-goals and measurable acceptance criteria.
+2. **Data and rights:** record source, creator, exact licence, commercial-use and derivative-work permissions, provenance and any training restrictions. Unknown rights or origin means HOLD; do not merge.
+3. **Implementation:** link each claimed implementation to code, a reproducible command or an artifact that can be inspected.
+4. **Testing:** report dataset split, evaluation protocol, metrics, failure cases and limitations. Avoid unsupported accuracy or performance claims.
+5. **Physical validation:** treat hardware, field operation, safety and durability as NOT YET VERIFIED until documented tests exist.
+6. **Public communication:** keep English and Thai pages aligned with the same approved facts, dates, status labels and proposed-versus-verified boundaries.
+
+### Recommended next evidence milestones
+
+- **Coconut Harvest AI:** build a rights-cleared, expert-reviewable image set across four maturity classes; keep biological maturity and harvest suitability separate from visible colour; publish a reproducible baseline and uncertainty/error analysis.
+- **Sentinel:** choose one supervised inspection mission and define site hazards, sensor needs, operating limits and acceptance criteria before selecting hardware.
+- **AI HOME:** restrict the first use case to owner-authorised indoor awareness; define privacy, sensor calibration, alert verification and certified-alarm boundaries.
+- **AI NOMAD:** freeze the compact upright vertical body and four-small-wheel design direction; verify envelope, centre of gravity, wheel packaging, manual recovery and safe user interaction before autonomy claims.
+- **AI Global SUV:** prioritise evidence-grounded road/flood hazard perception and advisory-only output; keep Full HEV, RWD-first/AWD and 700 mm wading as proposed engineering targets until formally selected and tested.
+- **AI Step-Through Scooter:** prioritise rider-first step-through ergonomics, petrol-primary Mild Hybrid research and flood-hazard awareness; keep the 20 cm wading depth as a proposed target requiring controlled validation.
+
+**Shared AI Core** remains common infrastructure, not a seventh product. Keep its interfaces, safety/verification gates, uncertainty handling, abstention and safe-hold behaviour documented independently, then reference the exact reusable component from each product.
+
+## Public evidence status
+
+PUI89 remains an independent founder-led initiative. No public statement should imply registration as a manufacturer, funding, customer validation, production capability, deployment, or a validated physical product unless new evidence is linked and reviewed. Use **Proposed / Specified / Implemented / Tested / Validated** precisely; simulation and software tests do not prove physical performance.
