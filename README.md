@@ -55,3 +55,10 @@ PUI89 is independently developed. No partnership, sponsorship, equipment availab
 ---
 
 <sub>Thailand · Independent · Evidence-led · Safety-conscious · Open-source-first</sub>
+
+
+## Portfolio-wide Cybersecurity
+
+- [PUI89 Security by Design](https://pui89.github.io/security.html)
+- [Organization security policy](SECURITY.md)
+- Covers six products and twelve canonical research topics; evidence states remain separate.
