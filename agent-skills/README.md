@@ -53,3 +53,14 @@ The Markdown files are free to read and use. This does **not** make an AI assist
 - Automated lint/tests: **NOT YET TESTED**.
 - Product integration: **NOT YET IMPLEMENTED**.
 - Operational validation: **NOT YET VERIFIED**.
+
+
+## Local metadata check
+
+A dependency-free validator is included:
+
+```bash
+python agent-skills/scripts/validate_skills.py
+```
+
+It checks that each `skills/*/SKILL.md` has required frontmatter, a valid unique name matching its folder, a non-empty description within the length limit, and a non-empty instruction body. It does not execute skills or validate runtime behavior, security, licensing or research quality. Python 3 is required; no package installation is needed.
