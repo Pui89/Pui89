@@ -62,3 +62,7 @@ PUI89 is independently developed. No partnership, sponsorship, equipment availab
 - [PUI89 Security by Design](https://pui89.github.io/security.html)
 - [Organization security policy](SECURITY.md)
 - Covers six products and twelve canonical research topics; evidence states remain separate.
+
+## Post-Patch Compromise Recovery
+
+[Post-Patch Compromise Assessment & Persistence Recovery](POST_PATCH_COMPROMISE_ASSESSMENT.md) — Post-patch persistence review and evidence-based compromise recovery baseline.
