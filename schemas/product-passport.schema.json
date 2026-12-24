@@ -1,0 +1,411 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pui89.github.io/schemas/product-passport.schema.json",
+  "title": "PUI89 Digital Product Passport",
+  "description": "Shared, evidence-oriented passport record for the six PUI89 product families. This schema is an internal proposal, not a certification or proof of manufacture.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "record_type",
+    "product_identity",
+    "record_status",
+    "created_at",
+    "updated_at"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "record_type": {
+      "const": "PUI89_DIGITAL_PRODUCT_PASSPORT"
+    },
+    "product_identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "family_code",
+        "product_name",
+        "unit_id",
+        "uuid"
+      ],
+      "properties": {
+        "family_code": {
+          "enum": [
+            "PUI89-SEN",
+            "PUI89-CHV",
+            "PUI89-HOM",
+            "PUI89-NOM",
+            "PUI89-SUV",
+            "PUI89-SCO"
+          ]
+        },
+        "product_name": {
+          "enum": [
+            "Sentinel All-Terrain Inspection Robot Dog",
+            "Coconut Harvest AI",
+            "AI HOME",
+            "AI NOMAD",
+            "PUI89 AI Global SUV",
+            "AI Step-Through Scooter"
+          ]
+        },
+        "unit_id": {
+          "type": "string",
+          "pattern": "^PUI89-(SEN|CHV|HOM|NOM|SUV|SCO)-[0-9]{6,}$"
+        },
+        "uuid": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "manufacturer_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "manufacturing_site": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "country_of_manufacture": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "production_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "lot_or_batch_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "record_status": {
+      "enum": [
+        "TEMPLATE",
+        "PROPOSED",
+        "ACTIVE",
+        "SUSPENDED",
+        "RETIRED",
+        "VOID"
+      ]
+    },
+    "product_configuration": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "hardware_revision": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "bom_revision": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "firmware_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "software_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ai_model_versions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "version"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "version": {
+                "type": "string"
+              },
+              "artifact_sha256": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^([a-fA-F0-9]{64})?$"
+              }
+            }
+          }
+        },
+        "configuration_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "supply_chain": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "component_id",
+          "description",
+          "origin_status"
+        ],
+        "properties": {
+          "component_id": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "supplier_name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "part_number": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "country_of_origin": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "origin_status": {
+            "enum": [
+              "VERIFIED",
+              "DECLARED_UNVERIFIED",
+              "UNKNOWN",
+              "NOT_APPLICABLE"
+            ]
+          },
+          "commercial_rights_status": {
+            "enum": [
+              "PASS",
+              "HOLD",
+              "REJECT",
+              "NOT_ASSESSED"
+            ]
+          },
+          "evidence_reference": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "safety_and_compliance": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "applicable_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "certifications": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "scheme",
+              "status"
+            ],
+            "properties": {
+              "scheme": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "NOT_ASSESSED",
+                  "IN_PROGRESS",
+                  "VERIFIED",
+                  "NOT_APPLICABLE"
+                ]
+              },
+              "certificate_reference": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "issuer": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "valid_until": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              }
+            }
+          }
+        },
+        "vehicle_vin": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "For applicable road vehicles only; never replaced by PUI89 unit_id."
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "evidence_id",
+          "evidence_type",
+          "status"
+        ],
+        "properties": {
+          "evidence_id": {
+            "type": "string"
+          },
+          "evidence_type": {
+            "enum": [
+              "DESIGN",
+              "BOM",
+              "SOURCE_RIGHTS",
+              "TEST",
+              "CALIBRATION",
+              "INSPECTION",
+              "CERTIFICATE",
+              "REPAIR",
+              "INCIDENT",
+              "OTHER"
+            ]
+          },
+          "status": {
+            "enum": [
+              "PROPOSED",
+              "SCREENED",
+              "APPROVED",
+              "IMPLEMENTED",
+              "TESTED",
+              "VALIDATED",
+              "HOLD",
+              "REJECTED"
+            ]
+          },
+          "description": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "uri_or_repository_path": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "sha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^([a-fA-F0-9]{64})?$"
+          },
+          "captured_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "reviewed_by": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "lifecycle_event_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "privacy": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "public_fields_approved": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "personal_data_present": {
+          "type": "boolean"
+        },
+        "retention_policy_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "record_owner": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pui89.github.io/schemas/lifecycle-event.schema.json",
+  "title": "PUI89 Product Lifecycle Event",
+  "description": "Append-only event record linked to one product passport. Corrections are new events that reference the superseded event.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "event_id",
+    "unit_id",
+    "event_type",
+    "occurred_at",
+    "recorded_at",
+    "actor",
+    "source",
+    "event_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "event_id": {
+      "type": "string",
+      "minLength": 8
+    },
+    "unit_id": {
+      "type": "string",
+      "pattern": "^PUI89-(SEN|CHV|HOM|NOM|SUV|SCO)-[0-9]{6,}$"
+    },
+    "event_type": {
+      "enum": [
+        "DESIGN_RELEASE",
+        "SUPPLIER_CHANGE",
+        "COMPONENT_INSTALL",
+        "MANUFACTURING",
+        "QUALITY_INSPECTION",
+        "TEST",
+        "CALIBRATION",
+        "SOFTWARE_UPDATE",
+        "AI_MODEL_UPDATE",
+        "DELIVERY",
+        "INSTALLATION",
+        "MAINTENANCE",
+        "REPAIR",
+        "COMPONENT_REPLACEMENT",
+        "INCIDENT",
+        "RECALL",
+        "DECOMMISSION",
+        "DISPOSAL",
+        "CORRECTION"
+      ]
+    },
+    "occurred_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "recorded_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "actor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "actor_type",
+        "actor_id"
+      ],
+      "properties": {
+        "actor_type": {
+          "enum": [
+            "PERSON",
+            "ORGANIZATION",
+            "SYSTEM"
+          ]
+        },
+        "actor_id": {
+          "type": "string"
+        },
+        "role": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_type",
+        "reference"
+      ],
+      "properties": {
+        "source_type": {
+          "enum": [
+            "WORK_ORDER",
+            "TEST_REPORT",
+            "INSPECTION_REPORT",
+            "SERVICE_RECORD",
+            "SOFTWARE_RELEASE",
+            "SUPPLIER_DOCUMENT",
+            "INCIDENT_REPORT",
+            "OTHER"
+          ]
+        },
+        "reference": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^([a-fA-F0-9]{64})?$"
+        }
+      }
+    },
+    "event_status": {
+      "enum": [
+        "RECORDED",
+        "REVIEWED",
+        "APPROVED",
+        "REJECTED",
+        "SUPERSEDED"
+      ]
+    },
+    "summary": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "measurements": {
+      "type": "object",
+      "additionalProperties": {
+        "type": [
+          "string",
+          "number",
+          "integer",
+          "boolean",
+          "null"
+        ]
+      }
+    },
+    "result": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "CONDITIONAL",
+        "NOT_APPLICABLE",
+        "NOT_VERIFIED"
+      ]
+    },
+    "deviation_or_risk": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "supersedes_event_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "change_reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "attachments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "reference"
+        ],
+        "properties": {
+          "reference": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^([a-fA-F0-9]{64})?$"
+          },
+          "media_type": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
