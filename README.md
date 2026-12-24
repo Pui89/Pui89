@@ -25,6 +25,10 @@ PUI89 is an initiative—not a registered manufacturer. Product concepts are not
 
 **PUI89 Shared AI Core** is common infrastructure, not a seventh product. It is intended to support reusable perception, multimodal reasoning, uncertainty handling, safety checks and evidence traceability across the portfolio.
 
+## Product identity and lifecycle traceability
+
+All six product programmes use the proposed [PUI89 Global Product Identity & Lifecycle Traceability Standard](https://pui89.github.io/docs/PUI89_GLOBAL_PRODUCT_IDENTITY_AND_TRACEABILITY_STANDARD_V1.0.md). It defines internal product-family codes, unique per-unit serials, UUIDs, QR/Data Matrix records, provenance, verification evidence, maintenance and end-of-life history. PUI89 IDs are internal identifiers, not GS1 GTINs, VINs, ISO-issued identifiers or certification. No physical-unit issuance or live traceability system is claimed until implemented and evidenced.
+
 ## Strategy and engineering principles
 
 **Build the Core. Prove the Products. Scale Globally.**
