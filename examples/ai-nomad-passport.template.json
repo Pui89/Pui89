@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "record_type": "PUI89_DIGITAL_PRODUCT_PASSPORT",
+  "product_identity": {
+    "family_code": "PUI89-NOM",
+    "product_name": "AI NOMAD",
+    "unit_id": "PUI89-NOM-000001",
+    "uuid": "00000000-0000-4000-8000-000000000001",
+    "manufacturer_name": null,
+    "manufacturing_site": null,
+    "country_of_manufacture": null,
+    "production_date": null,
+    "lot_or_batch_id": null
+  },
+  "record_status": "TEMPLATE",
+  "product_configuration": {
+    "hardware_revision": null,
+    "bom_revision": null,
+    "firmware_version": null,
+    "software_version": null,
+    "ai_model_versions": [],
+    "configuration_notes": "Illustrative template only; no physical unit is asserted to exist."
+  },
+  "supply_chain": [],
+  "safety_and_compliance": {
+    "applicable_requirements": [],
+    "certifications": [],
+    "vehicle_vin": null
+  },
+  "evidence": [],
+  "lifecycle_event_refs": [],
+  "privacy": {
+    "public_fields_approved": [],
+    "personal_data_present": false,
+    "retention_policy_ref": null
+  },
+  "created_at": "2026-12-24T00:00:00Z",
+  "updated_at": "2026-12-24T00:00:00Z",
+  "record_owner": "PUI89",
+  "notes": "SAMPLE TEMPLATE — not an issued serial number, production record, test result, certification, or proof of manufacture."
+}
