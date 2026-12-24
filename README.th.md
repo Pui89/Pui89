@@ -27,6 +27,10 @@ PUI89 เป็นโครงการริเริ่ม ไม่ใช่�
 
 ## อัตลักษณ์ผลิตภัณฑ์และการสอบกลับตลอดวงจรชีวิต
 
+- [แบบจำลองข้อมูล Digital Product Passport (DPP)](docs/PUI89_SHARED_DIGITAL_PRODUCT_PASSPORT_DATA_MODEL_V1.0.md)
+- [JSON Schema: Product Passport](schemas/product-passport.schema.json) · [Lifecycle Event](schemas/lifecycle-event.schema.json)
+- [ตัวอย่างแม่แบบ AI NOMAD](examples/ai-nomad-passport.template.json) เป็นเพียงแม่แบบ ไม่ใช่ระเบียนของเครื่องจริง
+
 ผลิตภัณฑ์ทั้ง 6 กลุ่มใช้ [มาตรฐานอัตลักษณ์ผลิตภัณฑ์และการสอบกลับตลอดวงจรชีวิต PUI89](https://pui89.github.io/docs/PUI89_GLOBAL_PRODUCT_IDENTITY_AND_TRACEABILITY_STANDARD_V1.0.md) ซึ่งกำหนดรหัสกลุ่มผลิตภัณฑ์ หมายเลขประจำเครื่อง UUID ระเบียน QR/Data Matrix แหล่งที่มาของชิ้นส่วนและซอฟต์แวร์ หลักฐานการทดสอบ การซ่อมบำรุง และประวัติสิ้นสุดอายุการใช้งาน รหัส PUI89 เป็นรหัสภายใน ไม่ใช่ GS1 GTIN, VIN, รหัสที่ ISO ออกให้ หรือใบรับรอง และยังไม่มีการออกหมายเลขให้เครื่องจริงหรือยืนยันว่ามีระบบสอบกลับที่ใช้งานแล้ว
 
 ## กลยุทธ์และหลักการทางวิศวกรรม
