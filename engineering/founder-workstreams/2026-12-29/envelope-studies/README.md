@@ -71,12 +71,27 @@ Source: https://github.com/Pui89/Coconut-Harvest-AI/blob/main/docs/PUI89_GLOBAL_
 
 **Unresolved:** tree/bunch height distribution, bunch mass and CoG, boom section geometry, actuator forces, boom deflection/buckling/fatigue, wind limits, soil bearing, stabilizer reactions, overturning margin, end-effector/cutting loads, bunch retention, power, transport compliance and recovery. No boom is modeled. The stabilizer-width datum is a gauge only, not an outrigger structure or load-bearing design.
 
+## First-order engineering screening calculations
+
+These are arithmetic screens from current target ranges only. They are not design allowables, ratings, component specifications or safety evidence.
+
+| Product | Screening calculation | Result | Boundary |
+|---|---|---:|---|
+| AI HOME | Static wheel load = m × g / 4 for 4–6 kg complete mass | 9.81–14.71 N per wheel | Assumes level ground and equal load share; no acceleration, obstacle, payload or dynamic factor. |
+| AI NOMAD | 10 kg complete-mass ceiling minus 8–9 kg empty-mass target | 1–2 kg payload headroom | Only if empty mass includes battery and installed hardware. Confirm the mass definition. |
+| AI NOMAD | Current cargo placeholder = 338 × 238 × 490 mm | 39.42 L gross placeholder | Not a measured cavity or net usable volume. It is close to the 35–40 L usable-storage target; internal components and structure may reduce net volume. |
+| Sentinel | 18–22 kg complete mass × g / 4 feet | 44.13–53.94 N per foot | If complete mass includes payload and load is equal/static. |
+| Sentinel | (18–22 kg base mass + 2–4 kg payload) × g / 4 feet | 49.03–63.74 N per foot | Alternative interpretation if payload is additional. The mass/payload definition must be reconciled before actuator or foot sizing. |
+| AI Global SUV | 2,700 kg GVWR target − 500 kg payload target | 2,200 kg implied curb-mass budget | Arithmetic only, assuming payload includes occupants/cargo and both targets use consistent definitions. |
+| Step-Through Scooter | Combined rider/passenger/cargo payload study target | 150 kg | No curb mass/GVWR target is supplied here; axle loads and tyre/brake sizing cannot be derived. |
+| Coconut Harvest AI | 3,200 mm midpoint deployed stabilizer width / 1,475 mm midpoint transport width | 2.17× width ratio | Width-gauge comparison only; no stabilizer reactions, support geometry or overturning margin is established. |
+
 ## Validation method and limits
 
 - OpenSCAD CLI: 2021.01; each SCAD file exported to STL.
 - Mesh inspection: trimesh; watertightness and bounding boxes checked.
 - SVG validation: Python XML parser.
-- No FreeCAD master assembly, STEP AP242, GD&T, FEA, mass/CoG calculation, component fit, strength, dynamics, stability, ingress, safety or physical prototype validation is claimed.
+- No FreeCAD master assembly, STEP AP242, GD&T, FEA, full mass/CoG model, component fit, strength, dynamics, stability, ingress, safety or physical prototype validation is claimed. The first-order arithmetic screens above are not substitutes for those analyses.
 - No component is selected. All product BOM lines remain HOLD pending exact manufacturer/MPN, datasheet, price/date, mass, material, lifecycle, COO, manufacturing site, beneficial ownership/control, certification and commercial-rights evidence.
 - ZCOR-6 remains mandatory: no China-origin parts/materials/equipment/manufacturing inputs and no Chinese ownership/control/JVs/strategic partners. Unknown evidence remains HOLD.
 
