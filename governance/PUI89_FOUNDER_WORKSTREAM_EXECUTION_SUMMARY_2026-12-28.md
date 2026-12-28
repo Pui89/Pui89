@@ -10,11 +10,11 @@
 | AI HOME | IN_PROGRESS | IN_PROGRESS — exact SCAD export/mesh verified | IN_PROGRESS | HOLD |
 | AI NOMAD Series 01 | IN_PROGRESS | IN_PROGRESS — exact SCAD export/mesh verified | IN_PROGRESS | HOLD |
 | Sentinel | IN_PROGRESS | IN_PROGRESS — exact SCAD export/mesh verified | IN_PROGRESS | HOLD |
-| AI Global SUV | IN_PROGRESS | HOLD — package inputs missing | IN_PROGRESS | HOLD |
-| Step-Through Scooter | IN_PROGRESS | HOLD — package inputs missing | IN_PROGRESS | HOLD |
-| Coconut Harvest AI | IN_PROGRESS | HOLD — mission/load/stability inputs missing | IN_PROGRESS | HOLD |
+| AI Global SUV | IN_PROGRESS | IN_PROGRESS — preliminary envelope study verified; component package open | IN_PROGRESS | HOLD |
+| Step-Through Scooter | IN_PROGRESS | IN_PROGRESS — preliminary envelope study verified; component package open | IN_PROGRESS | HOLD |
+| Coconut Harvest AI | IN_PROGRESS | IN_PROGRESS — carrier envelope study verified; boom/stability package open | IN_PROGRESS | HOLD |
 
-The central execution register contains 24 rows (four Founder responsibilities × six products). Current statuses: 15 IN_PROGRESS and 9 HOLD. HOLD is intentional where creating geometry or selecting parts without evidence would be unsafe or misleading.
+The central execution register contains 24 rows (four Founder responsibilities × six products). Current statuses: 18 IN_PROGRESS and 6 HOLD. HOLD is intentional where creating geometry or selecting parts without evidence would be unsafe or misleading.
 
 ## Draft PRs
 
@@ -42,6 +42,19 @@ Reference envelopes:
 
 **Boundary:** This proves source identity, OpenSCAD export and mesh integrity only. It does not prove fit, mass properties, centre of gravity, strength, fatigue, stability, torque, braking, thermal behaviour, RF performance, safety, manufacturability or physical performance. No FEA, prototype, certification or production CAD release is claimed.
 
+## Preliminary envelope CAD — SUV, Scooter and Coconut
+
+A consolidated parametric envelope package is stored in [engineering/founder-workstreams/2026-12-29/envelope-studies](https://github.com/Pui89/Pui89/tree/main/engineering/founder-workstreams/2026-12-29/envelope-studies). The package README records source ranges, assumptions, exact file names, validation method and limits.
+
+- [SUV 3D OpenSCAD](https://github.com/Pui89/Pui89/blob/main/engineering/founder-workstreams/2026-12-29/envelope-studies/PUI89_GLOBAL_SUV_PRELIM_ENVELOPE_STUDY_V0_1.scad) · [2D SVG](https://github.com/Pui89/Pui89/blob/main/engineering/founder-workstreams/2026-12-29/envelope-studies/PUI89_GLOBAL_SUV_PRELIM_ENVELOPE_STUDY_V0_1.svg)
+- [Scooter 3D OpenSCAD](https://github.com/Pui89/Pui89/blob/main/engineering/founder-workstreams/2026-12-29/envelope-studies/PUI89_STEP_THROUGH_SCOOTER_PRELIM_ENVELOPE_STUDY_V0_1.scad) · [2D SVG](https://github.com/Pui89/Pui89/blob/main/engineering/founder-workstreams/2026-12-29/envelope-studies/PUI89_STEP_THROUGH_SCOOTER_PRELIM_ENVELOPE_STUDY_V0_1.svg)
+- [Coconut carrier/stabilizer 3D OpenSCAD](https://github.com/Pui89/Pui89/blob/main/engineering/founder-workstreams/2026-12-29/envelope-studies/PUI89_COCONUT_CRAWLER_BASE_ENVELOPE_STUDY_V0_1.scad) · [2D SVG](https://github.com/Pui89/Pui89/blob/main/engineering/founder-workstreams/2026-12-29/envelope-studies/PUI89_COCONUT_CRAWLER_BASE_ENVELOPE_STUDY_V0_1.svg)
+- [Envelope study README and evidence boundaries](https://github.com/Pui89/Pui89/blob/main/engineering/founder-workstreams/2026-12-29/envelope-studies/README.md)
+
+Local OpenSCAD 2021.01 export and mesh checks passed; all three STL meshes are watertight. SUV bounds: 4,875 × 1,940 × 1,800 mm (7 disconnected components); Scooter: 2,000 × 730 × 1,200 mm (10 components); Coconut: 2,600 × 3,200 × 1,800 mm including the stabilizer-width datum (3 components). SVG XML parsing passed. These are envelope/reference models, not body/chassis/boom designs, fit checks or load-bearing structures.
+
+Coconut reach baseline reconciled: the existing manufacturing brief uses 8–12 m as the first practical reach-sizing study, 0–20 m as a later target, and 20–30 m as long-term research. The founder-requested 15 m vs 20 m comparison remains a trade-study question. Orchard spacing 5–7 m and visual research strata 0–30 m are not mechanical reach specifications.
+
 ## BOM and CAD input closure audit
 
 All six component-selection CSVs were fetched from their PR branches and parsed.
@@ -64,7 +77,7 @@ CAD input-closure registers:
 - Coconut: 16 inputs, all HOLD.
 - Total: 50 explicit CAD-blocking inputs, all HOLD.
 
-No dimensioned SUV or Scooter vehicle CAD was fabricated because package dimensions, hardpoints and powertrain interfaces are not approved. No Coconut boom/chassis CAD was fabricated because mission geometry, bunch mass/CG, reach, wind, boom loads, soil bearing, stabiliser reactions and cutting/retention loads remain open.
+Preliminary SUV and Scooter envelope studies were created from existing Global Manufacturing Design Brief ranges; these are not component-aware body/chassis CAD. Coconut carrier/stabilizer envelope study was created from existing transport, track, clearance and stabilizer ranges; no boom or load-bearing stabilizer structure is modeled. Remaining hardpoints, interfaces, loads and stability inputs remain open.
 
 ## NOMAD software CI correction
 
@@ -116,9 +129,9 @@ At the latest inspected PR heads:
 1. AI HOME: reconcile camera-free requirements; close sensor/RF interfaces, power/thermal budget, wheel load/torque/braking, mass/CoG, enclosure and safety case.
 2. NOMAD: close net usable storage, total mass budget, CG/tip stability, wheel/drive/brake/handle sizing, physical privacy shutter interfaces and manual recovery.
 3. Sentinel: define mission ODD, coordinate frames, joint axes/ranges, link lengths, actuator torque-speed/thermal, foot contact, mass/CoG/inertia and static/dynamic stability.
-4. SUV: close market/vehicle package, H-points, wheelbase/track, chassis, RWD Full HEV dimensions, HV battery, axle loads/CoG, thermal and wading hazard inputs.
-5. Scooter: close rider package, frame hardpoints, engine/MG/transmission dimensions, battery/BMS, brakes/suspension, fuel/exhaust thermal separation and water ingress requirements.
-6. Coconut: survey orchard spacing and bunch geometry/mass/CG; close 15 m vs 20 m reach; calculate boom bending/buckling/deflection/fatigue, wind, overturning, soil bearing, stabiliser reactions and end-effector loads.
+4. SUV: confirm the preliminary envelope range; close track, axle stations/overhangs, H-points, RWD Full HEV package, HV battery, axle loads/CoG, thermal and wading hazard inputs.
+5. Scooter: confirm the preliminary envelope range; close track, tyre, frame hardpoints, rider package, engine/MG/transmission, battery/BMS, brakes/suspension, fuel/exhaust thermal separation and water ingress requirements.
+6. Coconut: reconcile 8–12 m first practical study with the 15 m vs 20 m founder comparison; survey orchard spacing and bunch geometry/mass/CG; calculate boom bending/buckling/deflection/fatigue, wind, overturning, soil bearing, stabiliser reactions and end-effector loads.
 7. Convert category BOMs into exact candidates only after datasheet, MPN, lifecycle, price, COO, manufacturing site, ownership and commercial-rights evidence exists.
 8. Create FreeCAD master assemblies, STEP AP242, drawings/GD&T and manufacturing handover only after package, interfaces and engineering reviews close.
 
