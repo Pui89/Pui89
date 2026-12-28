@@ -136,3 +136,17 @@ At the latest inspected PR heads:
 8. Create FreeCAD master assemblies, STEP AP242, drawings/GD&T and manufacturing handover only after package, interfaces and engineering reviews close.
 
 **Release statement:** This is an updated execution and verification record. It does not claim completed engineering design, approved components, physical validation, prototype readiness or manufacturing release.
+
+
+## Expanded completeness register and closure pack — 2026-12-29
+
+The Master Register now tracks eight founder workstreams for each of six active products (48 product/workstream rows): concept/architecture, CAD, engineering specifications, BOM/component selection, requirements traceability, safety/risk analysis, verification/validation, and service/maintenance/lifecycle. The four new dimensions are NOT_STARTED; this is an explicit completeness gap, not a claim of completed work. The existing 18 IN_PROGRESS and 6 HOLD statuses remain unchanged.
+
+The consolidated closure pack is at [master-closure-pack](https://github.com/Pui89/Pui89/tree/main/engineering/founder-workstreams/2026-12-29/master-closure-pack):
+- [Master Engineering Closure Plan](https://github.com/Pui89/Pui89/blob/main/engineering/founder-workstreams/2026-12-29/master-closure-pack/PUI89_MASTER_ENGINEERING_CLOSURE_PLAN_V0.1.md)
+- [36-row Verification Matrix](https://github.com/Pui89/Pui89/blob/main/engineering/founder-workstreams/2026-12-29/master-closure-pack/PUI89_MASTER_VERIFICATION_MATRIX_V0.1.csv)
+- [Master Risk Register](https://github.com/Pui89/Pui89/blob/main/engineering/founder-workstreams/2026-12-29/master-closure-pack/PUI89_MASTER_RISK_REGISTER_V0.1.csv)
+
+The verification matrix defines six scenarios per product. Every test remains NOT_STARTED; acceptance thresholds must be derived from approved requirements and applicable standards before execution. The risk register records common and product-specific hazards; severity/likelihood remain TBD pending formal assessment. HOLD is used where design evidence or risk controls are critical and absent.
+
+The closure plan defines G0–G9 from mission/ODD through lifecycle release, requirement schema, product-specific input priorities, Shared AI Core boundaries, ZCOR-6 supplier evidence and change control. It is a work breakdown and evidence framework, not a safety case or product release.
