@@ -40,3 +40,12 @@ GitHub automatically triggered repository checks when draft PRs were opened. The
 3. Close package dimensions and interfaces for SUV, Scooter and Coconut before 3D/2D geometry.
 4. Convert every component category into exact candidate MPNs only after manufacturer evidence and ZCOR-6 screening.
 5. Complete engineering calculations and independent safety/verification plans before any prototype handoff.
+
+## Automated check observations (read-only review)
+- AI HOME: repository quality gate and security audit passed.
+- NOMAD: repository quality gate and PUI89 security checks passed, but HOMEGUARD CI and HOMEGUARD Security test job failed during pytest collection because `tests/test_nomad_side_by_side_sim.py` could not import `simulation` (`ModuleNotFoundError`). The failure is in the existing test/package import path, not in the new documentation or CAD files. This is recorded as a separate software-integration blocker; no workflow rerun was requested.
+- Sentinel: listed automated verification, Python tests, repository quality and security checks passed.
+- SUV: listed repository quality, security and product contract checks passed.
+- Scooter: listed repository quality, security and product contract checks passed.
+- Coconut: listed repository quality, automated verification and security checks passed; two additional jobs were still queued at the time of inspection.
+- GitHub automatically triggered these checks when draft PRs were opened or synchronized. They were not used as the main execution environment. No manual workflow reruns were requested.
