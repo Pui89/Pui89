@@ -33,10 +33,10 @@ This audit reuses the existing handover and PR. It does not create a duplicate R
 | GPT-AH-006 | BOM line IDs are unique and all unverified lines remain HOLD | PASS | 22 rows; 22 unique IDs; all are HOLD. This is a correct control state, not a verified or purchasable BOM. |
 | GPT-AH-007 | No BOM line is represented as origin-cleared | PASS | COO and supporting evidence remain TBD / absent; ZCOR-6 clearance count is zero. |
 | GPT-AH-008 | Camera-free concept is explicitly documented | PASS | v0.2 architecture describes a camera-free modality proposal and RF/antenna keep-outs. |
-| GPT-AH-009 | CAD envelope matches controlled Rev X1 baseline 270 × 320 × 304 mm | **FAIL** | Current SCAD declares 260 × 315 × 334 mm. Delta from controlled Rev X1: −10 mm width, −5 mm depth, +30 mm height. The model is not the approved Rev X1 geometry. |
+| GPT-AH-009 | CAD envelope matches controlled Rev X1 baseline 270 × 320 × 304 mm | **FAIL** | Current PR #183 SCAD declares 260 × 315 × 334 mm. Delta from controlled Rev X1: −10 mm width, −5 mm depth, +30 mm height. The checked-in model is not the approved Rev X1 geometry. |
 | GPT-AH-010 | Sensor architecture is consistent across controlled handover and v0.2 concept | **FAIL — CONFIGURATION CONFLICT** | Master handover lists RGB + IR/night vision capability; v0.2 camera-free concept excludes optical cameras. A controlled change/decision must reconcile these before CAD freeze. Do not silently treat either document as superseding the other. |
 
-### Result summary
+### Result summary for the checked-in source
 
 - 8 PASS (several explicitly limited to concept/document checks)
 - 2 FAIL
@@ -46,7 +46,27 @@ This audit reuses the existing handover and PR. It does not create a duplicate R
 
 The PASS results do not offset the two P0 configuration failures.
 
-## 3. Additional engineering calculations already recorded
+## 3. Corrective geometry experiment executed by GPT
+
+A local working copy of the existing concept SCAD was generated with only the outer envelope parameters changed to the controlled Rev X1 target: **W=270, D=320, H=304 mm**. Internal placeholder dimensions and positions were retained. The checked-in PR #183 source was not modified by this experiment.
+
+**Tool:** OpenSCAD CLI 2021.01; mesh inspection with Python / trimesh 4.11.1.
+
+| Check | Result |
+|---|---|
+| OpenSCAD STL export | PASS |
+| OpenSCAD top-level object | Simple: yes |
+| Mesh watertight | PASS |
+| Winding consistent / valid volume | PASS |
+| Exported placeholder mesh bounds | 270 × 320 × 277 mm |
+| Disconnected mesh islands | 7 |
+| Exported faces | 776 |
+
+**Interpretation:** This demonstrates that a local geometry trial using the target envelope can export as a valid closed mesh. The 277 mm mesh height is the highest exported placeholder geometry; the 304 mm outer reference envelope is a preview-only object and is not exported. Seven mesh islands are disconnected geometric groups, not an approved part count.
+
+**Limitations:** This is not an exact-commit rerun of PR #183, not a FreeCAD native assembly, not STEP AP242, not a 2D manufacturing drawing, and not a fit/interference/tolerance/FEA/mass/CG/strength/safety/manufacturability test. The source branch still contains the old 260 × 315 × 334 mm values; GPT-AH-009 therefore remains FAIL until the controlled source is updated and revalidated.
+
+## 4. Additional engineering calculations already recorded
 
 The preliminary static wheel-load calculation is in:
 
@@ -57,14 +77,19 @@ At a 4-wheel equal static split:
 - 6 kg total: 14.71 N per wheel.
 - 10 kg ceiling: 24.52 N per wheel.
 
+For a conservative idealized 3-support share:
+- 4 kg total: 13.08 N per support.
+- 6 kg total: 19.61 N per support.
+- 10 kg ceiling: 32.69 N per support.
+
 These are idealized static shares only. They do not establish dynamic wheel reactions, uneven-floor load transfer, impact, traction, braking, tipping, fatigue or payload capacity. The 10 kg ceiling is not a payload rating.
 
-## 4. Immediate corrective actions
+## 5. Immediate corrective actions
 
 | Priority | Action | Owner / execution | Exit evidence | Current status |
 |---|---|---|---|---|
-| P0 | Reconcile Rev X1 envelope against v0.2 CAD; produce a controlled Rev X1 geometry model at 270 × 320 × 304 mm or formally revise the baseline | GPT can revise concept CAD after configuration decision; Founder approval required for baseline change | Native editable CAD, STEP, 2D datum drawings, revision/change record | BLOCKED — current model mismatch |
-| P0 | Resolve camera-free vs RGB+IR conflict | Use camera-free as the current design direction only after a controlled change is recorded; preserve the legacy RGB+IR line as superseded only through change control | Approved sensor architecture and revised requirements traceability | BLOCKED — conflicting controlled documents |
+| P0 | Reconcile Rev X1 envelope against v0.2 CAD; update the controlled source to 270 × 320 × 304 mm | GPT has demonstrated a local geometry trial; source-branch correction and revalidation remain | Updated native source, STEP, 2D datum drawings, revision/change record and exact-source geometry test | BLOCKED — PR #183 source still mismatches |
+| P0 | Resolve camera-free vs RGB+IR conflict | Record the camera-free direction as a controlled change only after requirement traceability is updated; preserve legacy RGB+IR line as superseded only through change control | Approved sensor architecture and revised requirements traceability | BLOCKED — conflicting controlled documents |
 | P0 | Select drive/steering topology and define safe-stop path | GPT can compare architectures and calculate candidate loads/torque after speed, gradient, floor and stopping targets are set; qualified electrical/safety review required | Approved architecture, motor/gearbox datasheets, E-stop and motor-inhibit schematic | NOT STARTED / HOLD |
 | P0 | Close battery, BMS, charger, fuse, wire and protection design | GPT can create a requirements-based design review; competent electrical reviewer must approve | Cell provenance, datasheets, protection coordination, schematic and calculations | NOT STARTED / HOLD — DO NOT ENERGIZE |
 | P0 | Close ZCOR-6 for every part and sub-tier | GPT can screen evidence supplied by manufacturers/suppliers; no evidence means HOLD | Manufacturer, exact MPN, manufacturing site, COO, ownership/control and sub-tier evidence per line | HOLD — 0 cleared lines |
@@ -73,7 +98,7 @@ These are idealized static shares only. They do not establish dynamic wheel reac
 | P1 | Execute software/sensor simulation and fault injection | GPT can implement software tests and synthetic test harnesses once interfaces are fixed | Reproducible test logs, coverage and failure reports | PARTIAL / NOT RUN against released interfaces |
 | P2 | EMC, radio, battery and regulatory conformity | GPT can prepare applicability matrix and test plans | Accredited-lab or competent-body reports where required | NOT TESTED / NOT CERTIFIED |
 
-## 5. Test execution boundary
+## 6. Test execution boundary
 
 ### GPT can perform now
 - Requirements and document consistency audits.
@@ -95,7 +120,7 @@ These are idealized static shares only. They do not establish dynamic wheel reac
 
 **Safety stop:** Do not fabricate, buy, energize, charge or conduct powered motion tests from the current concept package. The existing handover stop-work rule remains active.
 
-## 6. Release gate
+## 7. Release gate
 
 Current gate: **Engineering input closure / concept correction — HOLD**.
 
