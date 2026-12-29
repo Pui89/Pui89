@@ -86,3 +86,8 @@ A new draft PR was opened in the private Shared AI Core repository:
 The existing Sentinel PR #319 remains draft/unmerged and remains a product acceptance BLOCK until the legacy narcotics-screening code is isolated or removed and all imports/tests are reconciled.
 
 This follow-on implementation closes only the creation of validation tooling. It does not close the six product native suites, 61 proposed capabilities, 344 capability assignment executions, 108 sensor applicability decisions, benchmark measurements on a verified held-out corpus, or any physical EVT/manufacturing release gate.
+
+
+## GPT documentation closeout — 2026-12-29
+
+The consolidated documentation closeout record is [PUI89 GPT Documentation Closeout](PUI89_GPT_DOCUMENTATION_CLOSEOUT_2026-12-29.md). It closes the documentation-consolidation task for evidence accessible to GPT while explicitly keeping product engineering, native tests, datasets, benchmarks, physical EVT and manufacturing release open. See that record for the six-product disposition, twelve-topic register, documentation inventory, evidence gaps and exact reopening criteria.
