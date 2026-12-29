@@ -72,3 +72,17 @@ If the central repository folder is named differently, point to the script's act
 A workstream closes only when its acceptance criteria are met, a pinned commit and reproducible command are recorded, native tests pass where applicable, independent evidence is attached, safety and rights gates are satisfied, and unresolved risks are accepted by the authorized owner. A PR open, source edit, test addition, synthetic pass, or document is not closure.
 
 **Current portfolio decision: NOT CLOSED.** Source-level work has advanced; repository-native execution, capability traceability, dataset/GT/leakage evidence, benchmarks, hardware validation, and AI HOME manufacturing release remain open.
+
+
+## 2026-12-29 follow-on implementation
+
+A new draft PR was opened in the private Shared AI Core repository:
+- PR #684: https://github.com/Pui89/PUI89-Shared-AI-Core/pull/684
+- Branch: gpt/dataset-sensor-benchmark-gates-20261229
+- Adds structural validators for dataset rights declarations, ZCOR-6 evidence fields, SHA-256 integrity, deterministic simulator Auto-GT metadata, source/near-duplicate group leakage, sensor calibration/expiry/timestamp synchronization, and held-out classification benchmark metrics.
+- Adds synthetic tests in tests/test_portfolio_evidence_gates.py.
+- The PR is draft, unmerged, and native tests are NOT RUN. The new code validates supplied declarations and metadata only; it does not independently authenticate them or prove real-world dataset/model/sensor quality.
+
+The existing Sentinel PR #319 remains draft/unmerged and remains a product acceptance BLOCK until the legacy narcotics-screening code is isolated or removed and all imports/tests are reconciled.
+
+This follow-on implementation closes only the creation of validation tooling. It does not close the six product native suites, 61 proposed capabilities, 344 capability assignment executions, 108 sensor applicability decisions, benchmark measurements on a verified held-out corpus, or any physical EVT/manufacturing release gate.
